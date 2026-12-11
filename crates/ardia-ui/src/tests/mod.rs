@@ -87,6 +87,7 @@ mod pinned_close;
 mod pinned_folder_drag;
 mod pinned_folder_minus;
 mod pinned_folder_open;
+mod playback_speed;
 mod popover_leaving_key;
 mod popover_motion;
 mod profile_swipe;
